@@ -22,13 +22,15 @@
   "delta1_server": {
     "bootstrap": null,
     "broker": {
-      "account_number": "237583013",
+      "account_number": null,
       "configured_live_account": "237583013",
-      "equity": 10535.3,
-      "mismatch": false,
-      "mismatch_reasons": [],
+      "equity": null,
+      "mismatch": true,
+      "mismatch_reasons": [
+        "broker_unreachable"
+      ],
       "n_positions": 1,
-      "reachable": true
+      "reachable": false
     },
     "heartbeats": {},
     "last_scan_run_id": null,
@@ -216,6 +218,6 @@
     "archived_at": "2026-08-06",
     "note": "replaced by fxp2 on DUQ897386/:4004"
   },
-  "pushed_at": 1797086340,
-  "pushed_at_iso": "2026-12-12T14:39:00Z"
+  "pushed_at": 1797086546,
+  "pushed_at_iso": "2026-12-12T14:42:26Z"
 }
