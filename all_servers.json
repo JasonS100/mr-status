@@ -40,7 +40,7 @@
     "ok": false,
     "portfolio_value": null,
     "schedule": {
-      "error": null,
+      "error": "TimeoutExpired: Command '['systemctl', 'show', 'delta1_server.service', '-p', 'Restart', '-p', 'RestartUSec', '--value', '--no-pager']' timed out after 3 seconds",
       "full_scan_et": "06:00",
       "host_cron": [
         "0 22 * * * /opt/trading/scripts/nightly_backup.sh >> /var/log/trading_backup.log 2>&1"
@@ -60,10 +60,7 @@
         "heartbeat_s": 60,
         "signal_s": 3600
       },
-      "service_restart": {
-        "delay": "10s",
-        "policy": "always"
-      }
+      "service_restart": null
     },
     "start_ts": null,
     "uptime_s": 0
@@ -152,6 +149,7 @@
     "book": null,
     "connected": null,
     "errors": [
+      "is-active: TimeoutExpired",
       "current.json: FileNotFoundError",
       "ready.json: FileNotFoundError"
     ],
@@ -160,7 +158,7 @@
     "port": null,
     "position_mnq": null,
     "reachable": false,
-    "service_active": false,
+    "service_active": null,
     "session": null,
     "spine": {},
     "status_age_sec": null,
@@ -196,6 +194,7 @@
     "book": null,
     "connected": null,
     "errors": [
+      "is-active: TimeoutExpired",
       "current.json: FileNotFoundError",
       "ready.json: FileNotFoundError"
     ],
@@ -204,7 +203,7 @@
     "port": null,
     "position_mnq": null,
     "reachable": false,
-    "service_active": false,
+    "service_active": null,
     "session": null,
     "spine": {},
     "status_age_sec": null,
@@ -218,6 +217,6 @@
     "archived_at": "2026-08-06",
     "note": "replaced by fxp2 on DUQ897386/:4004"
   },
-  "pushed_at": 1797106326,
-  "pushed_at_iso": "2026-12-12T20:12:06Z"
+  "pushed_at": 1797106421,
+  "pushed_at_iso": "2026-12-12T20:13:41Z"
 }
